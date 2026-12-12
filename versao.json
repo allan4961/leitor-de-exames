@@ -1,0 +1,6 @@
+{
+  "versao": "2.1.2",
+  "url": "https://github.com/allan4961/leitor-de-exames/releases/download/v2.1.2/LeitorDeExames-Setup-2.1.2.exe",
+  "sha256": "7a1183ea7acdc517c2485f69679a7f82010951fabbfce5c68eb0f390253697b8",
+  "notas": "Atualização automática ligada; correções de leitura (fonte da cópia com negrito, laudos com texto fora de ordem)."
+}
