@@ -1,6 +1,6 @@
 {
-  "versao": "2.2.0",
-  "url": "https://github.com/allan4961/leitor-de-exames/releases/download/v2.2.0/LeitorDeExames-Setup-2.2.0.exe",
-  "sha256": "3e338400ff33c4d585f7bbdc2dd5c803f72bbff0dc119c40656e5e4737fd5012",
-  "notas": "Nome do paciente acima do resultado (com aviso se os PDFs forem de pacientes diferentes); LDL acima de 115 em negrito; negrito também em exames com a referência ao lado do valor; acentos não viram mais '?' na cópia formatada; leitura melhor e mais rápida de PDF escaneado; relação PSA livre/total; albumina da urina não sai mais como albumina do sangue."
+  "versao": "2.2.1",
+  "url": "https://github.com/allan4961/leitor-de-exames/releases/download/v2.2.1/LeitorDeExames-Setup-2.2.1.exe",
+  "sha256": "510ff04f86be4e973672a5c6f7afa9c5b858cb354288dea07be33b19cc0af6fd",
+  "notas": "Botão Formato: escolha como o resultado sai (duas colunas, um por linha, linha corrida, agrupado por área ou por extenso com unidade), e a escolha fica guardada. Atualização pelo programa mais confiável: segunda forma de baixar e aviso com o motivo se falhar."
 }
